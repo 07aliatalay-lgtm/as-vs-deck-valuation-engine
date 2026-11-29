@@ -47,19 +47,7 @@ Instead of relying on a single static price target, `monte_carlo_valuation.py` s
 ### 2D Sensitivity Analysis (Growth vs. Year 3 FCF Margin)
 ![Monte Carlo Distribution](charts/monte_carlo_dist.png)
 
----
-
-## 4. Governance, Concentration Risk & Falsification Criteria
-While Amer Sports shows higher modeled upside under continuous double-digit growth, qualitative risk filters (Layer 5 & 6) highlight a key divergence:
-- **China / Governance Concentration (`AS`):** Controlled by an Anta Sports-led consortium with heavy reliance on Greater China retail expansion. Geopolitical tariffs or a domestic Chinese consumer slowdown could compress both growth and exit multiples simultaneously.
-- **Capital-Light Cash Compounder (`DECK`):** Does not require hyper-growth to deliver attractive per-share returns; even at mid-single-digit top-line growth (~6%), deploying ~$1B/year of FCF into share buybacks at ~10x EV/FCF creates strong downside protection.
-- **Falsification Triggers (What breaks the DECK thesis?):**
-  1. Gross margin falling below **55%** (indicating HOKA discounting/promotional pressure).
-  2. HOKA international growth stalling while operating margin drops below **18%**.
-
----
-
-## ## 3.5 Reverse DCF: What Growth Is the Market Pricing In?
+ ## 3.5 Reverse DCF: What Growth Is the Market Pricing In?
 
 Instead of forecasting a single target price, [reverse_dcf.py](reverse_dcf.py) works backward from today's Enterprise Value (`AS: $18.43B`, `DECK: $10.75B`) to calculate the **5-year annual Free Cash Flow growth rate (CAGR)** required to justify current valuations (assuming a 3.0% terminal growth rate):
 
@@ -87,3 +75,14 @@ While Enterprise Value (EV) captures business performance, shareholders earn **p
 - **The Buyback Floor:** Even under a **0% growth / flat 10.2x multiple** scenario, Deckers retiring ~21.2% of its share count over 3 years generates a **+32.1% per-share return (~9.7% CAGR)** purely from capital allocation.
 
 ![Buyback Impact](buyback_impact.png)
+---
+
+## 4. Governance, Concentration Risk & Falsification Criteria
+While Amer Sports shows higher modeled upside under continuous double-digit growth, qualitative risk filters (Layer 5 & 6) highlight a key divergence:
+- **China / Governance Concentration (`AS`):** Controlled by an Anta Sports-led consortium with heavy reliance on Greater China retail expansion. Geopolitical tariffs or a domestic Chinese consumer slowdown could compress both growth and exit multiples simultaneously.
+- **Capital-Light Cash Compounder (`DECK`):** Does not require hyper-growth to deliver attractive per-share returns; even at mid-single-digit top-line growth (~6%), deploying ~$1B/year of FCF into share buybacks at ~10x EV/FCF creates strong downside protection.
+- **Falsification Triggers (What breaks the DECK thesis?):**
+  1. Gross margin falling below **55%** (indicating HOKA discounting/promotional pressure).
+  2. HOKA international growth stalling while operating margin drops below **18%**.
+
+---
