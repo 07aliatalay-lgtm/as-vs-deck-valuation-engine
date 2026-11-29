@@ -41,7 +41,7 @@ Both companies post ~60% gross margins, yet Deckers achieves a **23.6% EBIT marg
 Instead of relying on a single static price target, [monte_carlo_valuation.py](monte_carlo_valuation.py) simulates **10,000 three-year Enterprise Value (EV) scenarios** using triangular probability distributions for Annual Revenue Growth (CAGR), Year 3 FCF Margin, and Exit EV/FCF Multiple.
 
 ### Simulation Summary (3-Year Projected EV Return, Excluding Interim Cash/Buybacks)
-[Sensitivity Heatmap](sensitivity_heatmap.png)
+
 | Metric | Amer Sports (`AS`) | Deckers Outdoor (`DECK`) |
 | :--- | :---: | :---: |
 | **Mean 3Y EV Return** | **+57.3%** | +34.3% |
@@ -54,7 +54,7 @@ Instead of relying on a single static price target, [monte_carlo_valuation.py](m
 ![Monte Carlo Distribution](monte_carlo_dist.png)
 
 ### 2D Sensitivity Analysis (Growth vs. Year 3 FCF Margin)
-![Sensitivity Heatmap](charts/sensitivity_heatmap.png)
+![Sensitivity Heatmap](sensitivity_heatmap.png)
 
 ## 5. Reverse DCF: What Growth Is the Market Pricing In?
 Instead of forecasting a single target price, [reverse_dcf.py](reverse_dcf.py) works backward from today's Enterprise Value (`AS: $18.43B`, `DECK: $10.75B`) to calculate the **5-year annual Free Cash Flow growth rate (CAGR)** required to justify current valuations (assuming a 3.0% terminal growth rate):
