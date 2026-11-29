@@ -73,3 +73,17 @@ Instead of forecasting a single target price, [reverse_dcf.py](reverse_dcf.py) w
 - ![Reverse DCF](reverse_dcf.png)
 - At a 10% hurdle rate, the market requires **Amer Sports** to compound FCF at **+12.1% annually** for 5 years, while pricing **Deckers** as if its FCF will **contract by -5.3% every year**—creating a wide margin of safety if Deckers merely maintains flat-to-modest growth.
 
+## 3.6 Capital Allocation & Buyback Impact (Per-Share Return)
+
+While Enterprise Value (EV) captures business performance, shareholders earn **per-share returns**. [buyback_impact.py](buyback_impact.py) models how **Deckers' aggressive share repurchases** (deploying 85% of FCF into buybacks) vs. **Amer Sports' growth-phase share dilution** (+2.5%/yr) reshape 3-year investor returns:
+
+| 3-Year Base Case Metric | Amer Sports (`AS`) | Deckers (`DECK`) |
+| :--- | :---: | :---: |
+| **Assumed Annual Revenue Growth** | +18.0% / yr | +6.0% / yr |
+| **Business Value (EV) Return Only** | **+63.8%** | +36.6% |
+| **3-Year Share Count Change** | +7.7% *(Dilution)* | **-18.5%** *(Buybacks)* |
+| **Total Per-Share Equity Return** | **+74.7%** *(20.4% CAGR)* | **+70.3%** *(19.4% CAGR)* |
+
+- **The Buyback Floor:** Even under a **0% growth / flat 10.2x multiple** scenario, Deckers retiring ~21.2% of its share count over 3 years generates a **+32.1% per-share return (~9.7% CAGR)** purely from capital allocation.
+
+![Buyback Impact](buyback_impact.png)
