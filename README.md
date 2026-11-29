@@ -42,10 +42,10 @@ Instead of relying on a single static price target, `monte_carlo_valuation.py` s
 | **Probability of Loss (<0%)** | 1.2% | 6.9% |
 | **Probability of >30% Return** | 82.1% | 54.8% |
 
-![Monte Carlo Distribution](charts/monte_carlo_dist.png)
+![Monte Carlo Distribution](monte_carlo_dist.png)
 
 ### 2D Sensitivity Analysis (Growth vs. Year 3 FCF Margin)
-![Sensitivity Heatmap](charts/sensitivity_heatmap.png)
+![Monte Carlo Distribution](charts/monte_carlo_dist.png)
 
 ---
 
