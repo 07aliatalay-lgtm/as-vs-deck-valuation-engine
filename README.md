@@ -41,7 +41,7 @@ Both companies post ~60% gross margins, yet Deckers achieves a **23.6% EBIT marg
 Instead of relying on a single static price target, [monte_carlo_valuation.py](monte_carlo_valuation.py) simulates **10,000 three-year Enterprise Value (EV) scenarios** using triangular probability distributions for Annual Revenue Growth (CAGR), Year 3 FCF Margin, and Exit EV/FCF Multiple.
 
 ### Simulation Summary (3-Year Projected EV Return, Excluding Interim Cash/Buybacks)
-
+[Sensitivity Heatmap](sensitivity_heatmap.png)
 | Metric | Amer Sports (`AS`) | Deckers Outdoor (`DECK`) |
 | :--- | :---: | :---: |
 | **Mean 3Y EV Return** | **+57.3%** | +34.3% |
