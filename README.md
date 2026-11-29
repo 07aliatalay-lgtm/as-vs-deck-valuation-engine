@@ -60,6 +60,8 @@ While Amer Sports shows higher modeled upside under continuous double-digit grow
 ---
 
 ## ## 3.5 Reverse DCF: What Growth Is the Market Pricing In?
+## 5. How to Run Locally
+
 
 Instead of forecasting a single target price, [reverse_dcf.py](reverse_dcf.py) works backward from today's Enterprise Value (`AS: $18.43B`, `DECK: $10.75B`) to calculate the **5-year annual Free Cash Flow growth rate (CAGR)** required to justify current valuations (assuming a 3.0% terminal growth rate):
 
