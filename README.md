@@ -54,8 +54,7 @@ Instead of relying on a single static price target, [monte_carlo_valuation.py](m
 ![Monte Carlo Distribution](monte_carlo_dist.png)
 
 ### 2D Sensitivity Analysis (Growth vs. Year 3 FCF Margin)
-![Sensitivity Heatmap](sensitivity_heatmap.png)
-
+![Sensitivity Heatmap](charts/sensitivity_heatmap.png)
 ---
 
 ## 5. Reverse DCF: What Growth Is the Market Pricing In?
