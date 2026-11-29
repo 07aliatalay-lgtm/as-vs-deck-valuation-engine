@@ -61,3 +61,15 @@ While Amer Sports shows higher modeled upside under continuous double-digit grow
 
 ## 5. How to Run Locally
 ```bash
+
+## 3.5 Reverse DCF: What Growth Is the Market Pricing In?
+
+Instead of forecasting a single target price, `reverse_dcf.py` works backward from today's Enterprise Value (`AS: $18.43B`, `DECK: $10.75B`) to calculate the **5-year annual Free Cash Flow growth rate (CAGR)** required to justify current valuations (assuming a 3.0% terminal growth rate):
+
+| Discount Rate (WACC) | Amer Sports (`AS` — 21.5x EV/FCF) | Deckers (`DECK` — 10.2x EV/FCF) |
+| :--- | :---: | :---: |
+| **9.0% WACC** | +8.2% / yr | -8.5% / yr |
+| **10.0% WACC (Base)** | **+12.1% / yr** | **-5.3% / yr** |
+| **11.0% WACC** | +15.6% / yr | -2.4% / yr |
+
+- **Key Takeaway:** At a 10% hurdle rate, the market requires **Amer Sports** to compound FCF at **+12.1% annually** for 5 years, while pricing **Deckers** as if its FCF will **contract by -5.3% every year**—creating a wide margin of safety if Deckers merely maintains flat-to-modest growth.
