@@ -96,3 +96,8 @@ While Amer Sports shows higher modeled upside under continuous double-digit grow
 - **Falsification Triggers (What breaks the DECK thesis?):**
   1. Gross margin falling below **55%** (indicating HOKA discounting/promotional pressure).
   2. HOKA international growth stalling while operating margin drops below **18%**.
+---
+
+## 8. Downloads & Supporting Files
+- 📊 **Comparative Financial Model (Excel):** [AS_vs_DECK_Model.xlsx](AS_vs_DECK_Model.xlsx)
+- 📑 **2-Page Institutional Equity Memo (PDF):** [Investment_Memo.pdf](Investment_Memo.pdf)
