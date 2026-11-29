@@ -55,7 +55,6 @@ Instead of relying on a single static price target, [monte_carlo_valuation.py](m
 
 ### 2D Sensitivity Analysis (Growth vs. Year 3 FCF Margin)
 ![Sensitivity Heatmap](charts/sensitivity_heatmap.png)
----
 
 ## 5. Reverse DCF: What Growth Is the Market Pricing In?
 Instead of forecasting a single target price, [reverse_dcf.py](reverse_dcf.py) works backward from today's Enterprise Value (`AS: $18.43B`, `DECK: $10.75B`) to calculate the **5-year annual Free Cash Flow growth rate (CAGR)** required to justify current valuations (assuming a 3.0% terminal growth rate):
